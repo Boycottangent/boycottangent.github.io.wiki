@@ -1,0 +1,1 @@
+© Boycottangent Wiki for [Botlog](https://botlog.in/)
