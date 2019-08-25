@@ -12,3 +12,4 @@ Welcome to the boycottangent.github.io wiki!
 * 文章写作
   * [front-matter](https://github.com/Boycottangent/boycottangent.github.io/wiki/front-matter)
   * [widgets](https://github.com/Boycottangent/boycottangent.github.io/wiki/widgets) 
+  * [双栏元素](https://github.com/Boycottangent/boycottangent.github.io/wiki/双栏元素)
