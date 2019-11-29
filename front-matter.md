@@ -15,7 +15,7 @@ tag:
   - XX # tag尽量简短，不超过4个字，不使用英文
 toc: true # or false
 top: X 
-thumbnail: 'URL' #尽量引自https://github.com/Boycottangent/Gitalk
+thumbnail: 'URL' #尽量引自https://github.com/Boycottangent/GitPic
 navbar: 
     menu:
         text_1: /XXXX
